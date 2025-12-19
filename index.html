@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container-fluid" id="main_container">
+    <h1 id="heading">Weather App</h1>
+    <button class="btn btn-outline-light" id="lightMode_btn" type="button">
+      <i class="fas fa-sun"></i> Light Mode
+    </button>
+    <button class="btn btn-outline-dark" id="darkMode_btn" type="button">
+      <i class="fas fa-moon"></i> Dark Mode
+    </button>
+    <form class="d-flex" id="search_bar">
+      <input class="form-control me-2" type="search" id="search_input" placeholder="Enter your city to Search"
+        aria-label="Search">
+      <button class="btn btn-outline-danger btn_submit" id="search_btn" type="submit">Search</button>
+    </form>
+  </div>
+  <!-- Add this after the search form -->
+<div class="popular-cities mt-3 mb-3">
+    
+  </div>
+    <div class="container-fluid">
+    <div class="row">
+      <div class="col-6 col-md-6" id="temperature_display">
+        <div class="card weather_card mx-auto">
+          <div class="card-body text-center">
+            <h5 class="card-title">City</h5>
+            <img src="https://openweathermap.org/img/wn/01d@2x.png" alt="Weather Icon" id="weatherImg" class="weather-icon img-fluid mb-2">
+            <p class="temp_display">__°C</p>
+            <p class="card-text">_</p>
+          </div>
+        </div>
+      </div>
+      <!-- Add the timer card -->
+      <div class="col-6 col-md-6">
+        <div class="card timer-card mx-auto">
+          <div class="card-body text-center">
+            <h5 class="card-title">Local Time</h5>
+            <div class="clock">
+              <span id="hours">00</span>:
+              <span id="minutes">00</span>:
+              <span id="seconds">00</span>
+            </div>
+            <div class="date" id="current-date">
+              Loading date...
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+</div>
+  <!-- Add this after your current weather card -->
+<div class="container-fluid" id="Future_data">
+    <div class="row">
+        <!-- Forecast Card 1 -->
+        <div class="col-12 col-sm-6 col-md-4 col-lg-2 mb-4">
+            <div class="card future-weather-card">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Day 1</h5>
+                    <img src="https://openweathermap.org/img/wn/01d@2x.png" alt="Weather Icon" class="weather-icon">
+                    <p class="card-text">__°C</p>
+                    <p class="card-text">Weather condition</p>
+                </div>
+            </div>
+        </div>
+        <!-- Repeat for 4 more cards -->
+    </div>
+</div>
+  <h1 id="heading">Weather forecast for the next five days</h1>
+<div class="container-fluid" id="Future_data">
+    <div class="row">
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2 mb-4">
+        <div class="card future-weather-card mx-auto">
+          <div class="card-body text-center">
+            <h5 class="card-title">Day 1</h5>
+            <img src="https://openweathermap.org/img/wn/01d@2x.png" alt="Weather Icon" class="weather-icon mb-2">
+            <p class="card-text">__°C</p>
+            <p class="card-text">Clear sky</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2 mb-4">
+        <div class="card future-weather-card mx-auto">
+          <div class="card-body text-center">
+            <h5 class="card-title">Day 2</h5>
+            <img src="https://openweathermap.org/img/wn/02d@2x.png" alt="Weather Icon" class="weather-icon mb-2">
+            <p class="card-text">__°C</p>
+            <p class="card-text">Partly cloudy</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2 mb-4">
+        <div class="card future-weather-card mx-auto">
+          <div class="card-body text-center">
+            <h5 class="card-title">Day 3</h5>
+            <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="Weather Icon" class="weather-icon mb-2">
+            <p class="card-text">__°C</p>
+            <p class="card-text">Rain</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2 mb-4">
+        <div class="card future-weather-card mx-auto">
+          <div class="card-body text-center">
+            <h5 class="card-title">Day 4</h5>
+            <img src="https://openweathermap.org/img/wn/11d@2x.png" alt="Weather Icon" class="weather-icon mb-2">
+            <p class="card-text">__°C</p>
+            <p class="card-text">Thunderstorm</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2 mb-4">
+        <div class="card future-weather-card mx-auto">
+          <div class="card-body text-center">
+            <h5 class="card-title">Day 5</h5>
+            <img src="https://openweathermap.org/img/wn/13d@2x.png" alt="Weather Icon" class="weather-icon mb-2">
+            <p class="card-text">__°C</p>
+            <p class="card-text">Snow</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+      
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="index.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
